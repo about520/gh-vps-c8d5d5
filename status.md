@@ -1,7 +1,7 @@
 # Windows 白嫖机
 
 - RDP 地址: 
-ykfyu-20-163-60-209.run.pinggy-free.link:41633
+gzaws-20-163-60-209.run.pinggy-free.link:37045
 - 通道: 
 pinggy（每 50 分钟换新地址）
 - 用户名: 
@@ -20,5 +20,5 @@ ui=True | langpack=True | ime=True | note=中文语言包已装上，桌面外�
 - RDP 服务: 
 Running
 - 时间: 
-2026-12-04 10:29:20
+2026-12-04 11:19:41
  UTC
